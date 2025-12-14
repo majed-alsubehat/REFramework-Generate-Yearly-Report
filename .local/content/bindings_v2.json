@@ -1,0 +1,40 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Credential",
+      "activityId": "GetRobotCredential_2",
+      "resource": "asset",
+      "id": "assetmajedalkhaldi84@gmail.com's workspaceFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "majedalkhaldi84@gmail.com's workspace",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Send Email",
+      "activityId": "SendMailConnections_1",
+      "resource": "Connection",
+      "key": "1bab39cf-3150-4f52-94ad-0c1748a06b7a",
+      "id": "Connection1bab39cf-3150-4f52-94ad-0c1748a06b7a1bab39cf-3150-4f52-94ad-0c1748a06b7aFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "1bab39cf-3150-4f52-94ad-0c1748a06b7a",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-microsoft-outlook365",
+        "UseConnectionService": "True"
+      }
+    }
+  ]
+}

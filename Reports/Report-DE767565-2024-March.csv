@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Date,Amount,Tax,Total,Currency
+613848,"Professional Services",2017-03-15,56289,11257.8,67546.8,EUR
+120197,"Beverages and Catering",2017-03-25,175195,35039,210234,EUR

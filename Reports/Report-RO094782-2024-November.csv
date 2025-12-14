@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+631302,"Various paper supplies",82611,16522.2,99133.2,RON,2017-11-23
+928686,"Professional Services",295285,59057,354342,USD,2017-11-09

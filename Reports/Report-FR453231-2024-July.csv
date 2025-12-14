@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+355744,"IT Support",282263,56452.6,338716,RON,2017-07-12
+815996,"IT Support",237339,47467.8,284807,USD,2017-07-17

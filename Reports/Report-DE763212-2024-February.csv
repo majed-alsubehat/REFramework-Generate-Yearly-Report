@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+124127,"Various paper supplies",53366,10673.2,64039.2,RON,2017-02-10
+800839,"Concierge Services",42870,8574,51444,RON,2017-02-05
+441886,"Professional Services",261694,52338.8,314033,RON,2017-02-25

@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+244329,"Professional Services",251535,50307,301842,USD,2017-04-14
+838706,"Beverages and Catering",222879,44575.8,267455,RON,2017-04-15
+844009,"Waste management services",236408,47281.6,283690,USD,2017-04-28

@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+636712,"IT Support",273069,54613.8,327683,USD,2017-08-27
+983346,"Concierge Services",261195,52239,313434,CAD,2017-08-26

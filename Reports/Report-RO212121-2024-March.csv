@@ -1,0 +1,5 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+137196,"Waste management services",288048,57609.6,345658,RON,2017-03-06
+290420,"Various paper supplies",161582,32316.4,193898,EUR,2017-03-03
+856417,"Beverages and Catering",128276,25655.2,153931,EUR,2017-03-07
+398811,"Professional Services",127893,25578.6,153472,EUR,2017-03-19

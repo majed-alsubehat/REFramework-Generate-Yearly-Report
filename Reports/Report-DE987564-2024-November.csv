@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+641968,"Professional Services",164986,32997.2,197983,RON,2017-11-02
+846189,"IT Support",144717,28943.4,173660,USD,2017-11-27
+268602,"Concierge Services",96869,19373.8,116243,CAD,2017-11-12
